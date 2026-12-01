@@ -1,100 +1,18 @@
-# Hi! I'm Alanis 👋
+# Hi, I'm Alanis 👋
 
-**Systems Engineer | Dev & QA Enthusiast 🐛**
+Systems Engineer (Pontificia Universidad Javeriana) working as a QA Analyst at Universidad de los Andes. I work on AI-assisted test automation with Playwright, acceptance-criteria audits and workflow automation.
 
----
+## Currently learning
 
-### 🌸 About Me
+- API testing and CI/CD pipelines
+- AI agents and workflow automation (n8n, Power Automate)
 
-```yaml
-name: Alanis Forero
-location: Colombia 🇨🇴
-role: Systems Engineer
-passion: Dev + QA + Automation
-currently_learning: test automation with Cypress 🧪
-side_quest: exploring AI tools like Copilot 🤖
-fur_babies: Onix y Domino 🐶🐶
-contact: alanisforero@gmail.com
-```
+## Selected projects
 
-- 🔭 I love building apps and understanding how they work from the inside
-- 🧪 Slowly turning into a **bug hunter** with Cypress
-- 🤖 Exploring **AI tools** to enhance dev and testing
-- 💡 Always curious, always learning
+- [Agent-RH](https://github.com/Alan1s/Agent-RH): AI agent for HR inquiries (n8n, Cohere, Neon, Telegram). Course project.
+- [cypress-pqrs-tests](https://github.com/Alan1s/cypress-pqrs-tests): end-to-end tests with Cypress. Learning project.
+- [KALA](https://github.com/KALA2501): functional prototype to monitor cognitive decline in Alzheimer's patients. University team project.
 
----
+## Connect
 
-### 🛠️ Tech Stack
-
-**💜 Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**🩷 Frameworks**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-
-**🌊 Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**🎨 Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![streak](https://github-readme-streak-stats.herokuapp.com/?user=Alan1s&stroke=818cf8&background=0d1117&ring=e879f9&fire=f472b6&currStreakNum=ffffff&currStreakLabel=e879f9&sideNums=ffffff&sideLabels=c4b5fd&dates=94a3b8&hide_border=true)
-
-</div>
-
----
-
-### 🐶 Doggies
-
-<div align="center">
-
-| 🐕 Onix | 🐕 Domino |
-|:-------:|:--------:|
-| Mi primer perrito | El chiquitin|
-| Ladrar es su hoobie fav | Juzga todo lo que hago |
-| Senior en ser el mejor | Principal ayudante de arrunchis|
-
-</div>
-
----
-
-### 🌐 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alanis-nicole-forero-salas-77508aa4)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://www.github.com/Alan1s)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alanisforero@gmail.com)
-
-![views](https://komarev.com/ghpvc/?username=Alan1s&color=e879f9&style=for-the-badge&label=Profile+Views)
-
-</div>
-
----
-
-<div align="center">
-
-*"First, solve the problem. Then, write the code."* ✨
-
-</div>
+- [LinkedIn](https://www.linkedin.com/in/alanis-nicole-forero-salas-77508aa4/)
